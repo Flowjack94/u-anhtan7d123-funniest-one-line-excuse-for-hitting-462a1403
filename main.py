@@ -17,6 +17,7 @@ def main() -> None:
     # One-sentence guard: a single terminal period, fixed length,
     # inside the 1-200 character gate.
     assert len(ENTRY) == 148, len(ENTRY)
+    assert ENTRY.startswith("Five more minutes"), ENTRY
     assert ENTRY.endswith(".") and ENTRY.count(".") == 1
     assert "\n" not in ENTRY
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
